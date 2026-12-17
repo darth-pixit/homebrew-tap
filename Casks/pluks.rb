@@ -1,6 +1,6 @@
 cask "pluks" do
-  version "0.13.1"
-  sha256 "3d881ca80db7e27899204542faaa44b0f88a0d976bdbc5abdf802002737ab729"
+  version "0.13.2"
+  sha256 "d4f2fa9b304cc9d70c25f34ed841b4a7347206c14210b76d1042a125dfad3a18"
 
   url "https://github.com/darth-pixit/pluks-releases/releases/download/v#{version}/Pluks_#{version}_universal.dmg",
       verified: "github.com/darth-pixit/pluks-releases/"
